@@ -1,2 +1,3 @@
 # robot-cts-submission-contract
-Robot CTS GitHub connector fixtures
+
+Fixture of github/08.submission_contract (one fixed branch per test file).
